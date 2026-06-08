@@ -1,0 +1,9 @@
+/* Small visual hint so the injected Maps tab feels native. */
+#ext-maps-tab-item a[data-ext-maps-tab="1"] {
+  cursor: pointer;
+}
+
+#ext-maps-tab-item svg {
+  vertical-align: middle;
+  margin-right: 6px;
+}

@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800">
+  <defs>
+    <filter id="winShadow"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.08"/></filter>
+  </defs>
+  <rect width="1280" height="800" fill="#f8f9fa"/>
+
+  <!-- Browser chrome -->
+  <rect x="0" y="0" width="1280" height="80" fill="#dde1e6"/>
+  <g transform="translate(24,28)">
+    <circle cx="0"  cy="0" r="7" fill="#ea4335"/>
+    <circle cx="22" cy="0" r="7" fill="#fbbc04"/>
+    <circle cx="44" cy="0" r="7" fill="#34a853"/>
+  </g>
+  <rect x="110" y="14" width="1100" height="36" rx="18" fill="#ffffff" stroke="#dadce0"/>
+  <text x="140" y="38" font-family="-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-size="14" fill="#5f6368">
+    https://www.google.com/search?q=best+pizza+near+me
+  </text>
+
+  <!-- Google header area -->
+  <g transform="translate(140, 110)" font-family="-apple-system,Segoe UI,Roboto,Arial,sans-serif">
+    <!-- Logo -->
+    <g font-size="32" font-weight="500">
+      <text x="0"  y="0" fill="#4285F4">G</text>
+      <text x="22" y="0" fill="#EA4335">o</text>
+      <text x="42" y="0" fill="#FBBC04">o</text>
+      <text x="62" y="0" fill="#4285F4">g</text>
+      <text x="82" y="0" fill="#34A853">l</text>
+      <text x="94" y="0" fill="#EA4335">e</text>
+    </g>
+    <!-- search box -->
+    <g transform="translate(160, -22)">
+      <rect x="0" y="0" width="640" height="44" rx="22" fill="#ffffff" stroke="#dfe1e5"/>
+      <text x="22" y="28" font-size="16" fill="#202124">best pizza near me</text>
+      <circle cx="610" cy="22" r="9" fill="none" stroke="#4285F4" stroke-width="2"/>
+      <line x1="617" y1="29" x2="624" y2="36" stroke="#4285F4" stroke-width="2"/>
+    </g>
+  </g>
+
+  <!-- Filter bar -->
+  <g transform="translate(140, 200)" font-family="-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-size="14">
+    <!-- All (selected) -->
+    <text x="0"   y="0" fill="#202124" font-weight="600">All</text>
+    <line x1="-4" y1="14" x2="22" y2="14" stroke="#1a73e8" stroke-width="3"/>
+    <!-- others -->
+    <g fill="#5f6368">
+      <g transform="translate(50, 0)">
+        <path d="M-18 -12 h12 v12 h-12 z M-16 -10 h8 v8 h-8 z" fill="#5f6368"/>
+        <text x="0" y="0">Images</text>
+      </g>
+      <g transform="translate(130, 0)">
+        <path d="M-18 -10 l12 6 l-12 6 z" fill="#5f6368"/>
+        <text x="0" y="0">Videos</text>
+      </g>
+      <g transform="translate(208, 0)">
+        <rect x="-18" y="-10" width="12" height="12" fill="#5f6368"/>
+        <text x="0" y="0">News</text>
+      </g>
+      <g transform="translate(274, 0)">
+        <text x="0" y="0">Shopping</text>
+      </g>
+    </g>
+
+    <!-- INJECTED Maps button -->
+    <g transform="translate(380, -20)">
+      <rect x="0" y="0" width="92" height="32" rx="16" fill="#e8f0fe" stroke="#1a73e8" stroke-width="1.5"/>
+      <g transform="translate(12, 7)">
+        <path d="M9 0C5.7 0 3 2.7 3 6c0 4.5 6 12 6 12s6-7.5 6-12C15 2.7 12.3 0 9 0zm0 8.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z" fill="#1a73e8"/>
+      </g>
+      <text x="38" y="22" font-weight="700" fill="#1a73e8">Maps</text>
+    </g>
+
+    <!-- More -->
+    <g fill="#5f6368">
+      <text x="500" y="0">More</text>
+      <path d="M538 -4 l5 6 l5 -6" stroke="#5f6368" stroke-width="1.5" fill="none"/>
+    </g>
+
+    <!-- Tools -->
+    <g fill="#5f6368">
+      <text x="620" y="0">Tools</text>
+    </g>
+
+    <!-- separator -->
+    <line x1="-4" y1="30" x2="900" y2="30" stroke="#ebebeb" stroke-width="1"/>
+  </g>
+
+  <!-- Big callout pointing at the Maps button (which sits around x=520, y=200) -->
+  <g transform="translate(670, 130)">
+    <!-- bubble -->
+    <rect x="0" y="0" width="320" height="100" rx="14" fill="#fbbc04"/>
+    <text x="160" y="42" text-anchor="middle" font-family="-apple-system,Segoe UI,Roboto,Arial,sans-serif"
+          font-size="22" font-weight="700" fill="#202124">New "Maps" button</text>
+    <text x="160" y="72" text-anchor="middle" font-family="-apple-system,Segoe UI,Roboto,Arial,sans-serif"
+          font-size="14" fill="#202124">added by the extension — one click opens the map</text>
+    <!-- arrow from bubble bottom-left towards the Maps button -->
+    <path d="M30 100 Q 0 130 -80 70" stroke="#fbbc04" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <polygon points="-80,70 -68,68 -74,80" fill="#fbbc04"/>
+  </g>
+
+  <!-- Fake search results -->
+  <g transform="translate(140, 290)" font-family="-apple-system,Segoe UI,Roboto,Arial,sans-serif">
+    <g transform="translate(0,0)">
+      <text x="0" y="0" font-size="14" fill="#5f6368">www.example-pizzeria.com</text>
+      <text x="0" y="22" font-size="20" fill="#1a0dab" font-weight="500">Tony's Pizzeria — Wood-fired pizza in town</text>
+      <text x="0" y="48" font-size="14" fill="#4d5156">Award-winning Neapolitan pizza, fresh ingredients, family recipes since 1962.</text>
+      <text x="0" y="68" font-size="14" fill="#4d5156">Open today 12:00–23:30. Delivery and takeaway available.</text>
+    </g>
+    <g transform="translate(0,120)">
+      <text x="0" y="0" font-size="14" fill="#5f6368">www.example-list.com › best-pizza</text>
+      <text x="0" y="22" font-size="20" fill="#1a0dab" font-weight="500">The 15 best pizza places near you (2026 edition)</text>
+      <text x="0" y="48" font-size="14" fill="#4d5156">Our updated ranking of the top pizzerias, with photos, reviews, prices and</text>
+      <text x="0" y="68" font-size="14" fill="#4d5156">opening hours. Filter by neighborhood, price or style.</text>
+    </g>
+    <g transform="translate(0,240)">
+      <text x="0" y="0" font-size="14" fill="#5f6368">en.wikipedia.org › wiki › Pizza</text>
+      <text x="0" y="22" font-size="20" fill="#1a0dab" font-weight="500">Pizza — Wikipedia</text>
+      <text x="0" y="48" font-size="14" fill="#4d5156">Pizza is a dish of Italian origin consisting of a usually round, flat base of</text>
+      <text x="0" y="68" font-size="14" fill="#4d5156">leavened wheat-based dough topped with tomatoes, cheese and toppings.</text>
+    </g>
+  </g>
+
+  <!-- bottom caption -->
+  <g transform="translate(140, 740)" font-family="-apple-system,Segoe UI,Roboto,Arial,sans-serif">
+    <text x="0" y="0" font-size="16" fill="#5f6368">Maps Tab adds the missing shortcut right where you expect it.</text>
+  </g>
+</svg>

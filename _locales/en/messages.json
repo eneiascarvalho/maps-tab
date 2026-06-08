@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Maps Tab — Quick Maps button for Search",
+    "description": "Name of the extension shown in the Chrome Web Store."
+  },
+  "extDescription": {
+    "message": "Adds a Maps button to the search results filter bar, so you can open your current query in a map with one click.",
+    "description": "Short description of the extension."
+  },
+  "mapsLabel": {
+    "message": "Maps",
+    "description": "Label of the injected Maps tab button."
+  }
+}

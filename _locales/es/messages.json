@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Maps Tab — Botón de mapas en los resultados",
+    "description": "Nombre de la extensión en la tienda."
+  },
+  "extDescription": {
+    "message": "Añade un botón “Maps” a la barra de filtros de resultados para abrir tu búsqueda actual en un mapa con un clic.",
+    "description": "Descripción corta de la extensión."
+  },
+  "mapsLabel": {
+    "message": "Maps",
+    "description": "Texto de la pestaña Maps que se inyecta."
+  }
+}

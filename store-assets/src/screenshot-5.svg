@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800">
+  <rect width="1280" height="800" fill="#ffffff"/>
+
+  <g font-family="-apple-system,Segoe UI,Roboto,Arial,sans-serif">
+    <text x="640" y="80" text-anchor="middle" font-size="34" font-weight="800" fill="#202124">Works on your local Google domain</text>
+    <text x="640" y="120" text-anchor="middle" font-size="18" fill="#5f6368">Same shortcut, dozens of regional sites — automatically.</text>
+  </g>
+
+  <!-- World map dot pattern background -->
+  <g fill="#1a73e8" opacity="0.06" transform="translate(0, 160)">
+    <g>
+      <circle cx="200" cy="100" r="4"/><circle cx="240" cy="140" r="4"/><circle cx="280" cy="120" r="4"/>
+      <circle cx="320" cy="160" r="4"/><circle cx="360" cy="200" r="4"/><circle cx="400" cy="180" r="4"/>
+      <circle cx="500" cy="120" r="4"/><circle cx="540" cy="160" r="4"/><circle cx="600" cy="140" r="4"/>
+      <circle cx="700" cy="200" r="4"/><circle cx="800" cy="240" r="4"/><circle cx="900" cy="180" r="4"/>
+      <circle cx="1000" cy="160" r="4"/><circle cx="1080" cy="200" r="4"/>
+      <circle cx="250" cy="300" r="4"/><circle cx="290" cy="340" r="4"/><circle cx="330" cy="320" r="4"/>
+      <circle cx="700" cy="340" r="4"/><circle cx="750" cy="360" r="4"/>
+    </g>
+  </g>
+
+  <!-- Domain chips grid -->
+  <g font-family="-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-size="16" font-weight="600">
+    <g fill="#202124">
+      <g transform="translate(180, 200)">
+        <g>
+          <rect x="0" y="0" width="200" height="56" rx="28" fill="#e8f0fe" stroke="#1a73e8"/>
+          <text x="100" y="36" text-anchor="middle" fill="#1a73e8">google.com</text>
+        </g>
+        <g transform="translate(240, 0)">
+          <rect x="0" y="0" width="200" height="56" rx="28" fill="#e8f0fe" stroke="#1a73e8"/>
+          <text x="100" y="36" text-anchor="middle" fill="#1a73e8">google.es</text>
+        </g>
+        <g transform="translate(480, 0)">
+          <rect x="0" y="0" width="200" height="56" rx="28" fill="#e8f0fe" stroke="#1a73e8"/>
+          <text x="100" y="36" text-anchor="middle" fill="#1a73e8">google.com.mx</text>
+        </g>
+        <g transform="translate(720, 0)">
+          <rect x="0" y="0" width="200" height="56" rx="28" fill="#e8f0fe" stroke="#1a73e8"/>
+          <text x="100" y="36" text-anchor="middle" fill="#1a73e8">google.com.br</text>
+        </g>
+      </g>
+
+      <g transform="translate(180, 290)">
+        <g>
+          <rect x="0" y="0" width="200" height="56" rx="28" fill="#e8f0fe" stroke="#1a73e8"/>
+          <text x="100" y="36" text-anchor="middle" fill="#1a73e8">google.com.ar</text>
+        </g>
+        <g transform="translate(240, 0)">
+          <rect x="0" y="0" width="200" height="56" rx="28" fill="#e8f0fe" stroke="#1a73e8"/>
+          <text x="100" y="36" text-anchor="middle" fill="#1a73e8">google.co.uk</text>
+        </g>
+        <g transform="translate(480, 0)">
+          <rect x="0" y="0" width="200" height="56" rx="28" fill="#e8f0fe" stroke="#1a73e8"/>
+          <text x="100" y="36" text-anchor="middle" fill="#1a73e8">google.de</text>
+        </g>
+        <g transform="translate(720, 0)">
+          <rect x="0" y="0" width="200" height="56" rx="28" fill="#e8f0fe" stroke="#1a73e8"/>
+          <text x="100" y="36" text-anchor="middle" fill="#1a73e8">google.fr</text>
+        </g>
+      </g>
+
+      <g transform="translate(180, 380)">
+        <g>
+          <rect x="0" y="0" width="200" height="56" rx="28" fill="#e8f0fe" stroke="#1a73e8"/>
+          <text x="100" y="36" text-anchor="middle" fill="#1a73e8">google.it</text>
+        </g>
+        <g transform="translate(240, 0)">
+          <rect x="0" y="0" width="200" height="56" rx="28" fill="#e8f0fe" stroke="#1a73e8"/>
+          <text x="100" y="36" text-anchor="middle" fill="#1a73e8">google.co.jp</text>
+        </g>
+        <g transform="translate(480, 0)">
+          <rect x="0" y="0" width="200" height="56" rx="28" fill="#e8f0fe" stroke="#1a73e8"/>
+          <text x="100" y="36" text-anchor="middle" fill="#1a73e8">google.co.in</text>
+        </g>
+        <g transform="translate(720, 0)">
+          <rect x="0" y="0" width="200" height="56" rx="28" fill="#1a73e8" stroke="#1a73e8"/>
+          <text x="100" y="36" text-anchor="middle" fill="#ffffff">+ many more</text>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- Localized -->
+  <g transform="translate(640, 540)" font-family="-apple-system,Segoe UI,Roboto,Arial,sans-serif" text-anchor="middle">
+    <text x="0" y="0" font-size="22" font-weight="700" fill="#202124">Available in English and Spanish</text>
+    <text x="0" y="34" font-size="15" fill="#5f6368">More languages welcome via translation contributions.</text>
+  </g>
+
+  <!-- bottom CTA -->
+  <g transform="translate(640, 700)" font-family="-apple-system,Segoe UI,Roboto,Arial,sans-serif" text-anchor="middle">
+    <rect x="-180" y="-30" width="360" height="56" rx="28" fill="#1a73e8"/>
+    <text x="0" y="6" font-size="20" font-weight="700" fill="#ffffff">Add Maps Tab to your browser</text>
+  </g>
+</svg>
